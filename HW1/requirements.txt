@@ -1,0 +1,4 @@
+transformers==4.22.2
+gdown
+-r Multiple-choice/requirements.txt
+-r Question-answering/requirements.txt

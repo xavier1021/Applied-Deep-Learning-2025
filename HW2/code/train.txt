@@ -1,0 +1,14 @@
+python3 train_qlora.py \
+  --base_model_path Qwen/Qwen3-4B \
+  --train_json ./data/train.json \
+  --output_dir ./outputs_qwen3_pm311 \
+  --per_device_train_batch_size 1 \
+  --gradient_accumulation_steps 32 \
+  --epochs 5 \
+  --learning_rate 8e-5 \
+  --warmup_ratio 0.06 \
+  --lora_r 32 \
+  --lora_alpha 64 \
+  --lora_dropout 0.05 \
+  --cutoff_len 2048 \
+  --eval_json ./data/public_t
